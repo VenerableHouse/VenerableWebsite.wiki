@@ -80,6 +80,10 @@ After activating the virtualenv, the Python binary and packages you run/install 
 ```
 alias source-ruddweb="source $HOME/virtualenvs/ruddweb/bin/activate"
 ```
+To stop using the virtualenv, simply run:
+```
+deactivate
+```
 
 ## Installing MariaDB
 
@@ -95,3 +99,18 @@ cd <path to repository>
 mysql -u root -p < database/setup.sql
 mysql -u ruddweb_test --password=public < database/reset.sql
 ```
+
+You should now be able to run the website locally on your computer:
+```
+source-ruddweb (activate the virtualenv)
+pip install -r requirements.txt
+python run_server.py --port 5000 --env test
+```
+And make requests to the test server by pointing your browser to http://localhost:5000/.
+
+# Developing on the Ruddock server
+
+This is an alternative if you don't want to set up a full stack on your own computer. It is also useful for verifying changes in the dev environment before pushing it to production. 
+
+
+
