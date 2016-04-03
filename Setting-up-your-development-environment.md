@@ -2,6 +2,13 @@
 
 These instructions are written assuming you start with a clean installation of Ubuntu, and can be lightly modified for other Linux distros or OS X.
 
+## Clone the repository
+```
+git clone https://github.com/RuddockHouse/RuddockWebsite
+```
+I'd recommend setting up ssh with Github:
+https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/
+
 ## Installing Python
 
 We will compile and install Python from source, rather than depending on the version shipped with Ubuntu. Why? 
@@ -45,7 +52,7 @@ This is fine, all of those modules are deprecated or unnecessary. Make sure ever
 ```
 make test
 ```
-Assuming everything is fine, install this compilation system-wide:
+Assuming everything is fine, install Python system-wide:
 ```
 sudo make install
 ```
@@ -72,4 +79,19 @@ source ~/virtualenvs/ruddweb/bin/activate
 After activating the virtualenv, the Python binary and packages you run/install are all contained in this environment (use pip to install any Python packages you require). You may also want to add this to your `.bashrc`:
 ```
 alias source-ruddweb="source $HOME/virtualenvs/ruddweb/bin/activate"
+```
+
+## Installing MariaDB
+
+Install these packages with apt-get:
+* mariadb-server
+* libmariadbclient-dev (needed by the mysql-python package)
+
+Since this database is just for testing purposes, a root password isn't strictly necessary (but certainly not a bad idea). You can start/restart/stop the database using `sudo service mysql <action>` and access the interactive shell with `mysql -u root -p`.
+
+Set up the test user and database:
+```
+cd <path to repository>
+mysql -u root -p < database/setup.sql
+mysql -u ruddweb_test --password=public < database/reset.sql
 ```
