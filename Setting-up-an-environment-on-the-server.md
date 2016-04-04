@@ -1,4 +1,4 @@
-If you don't want to set up a full stack on your own computer (instructions [[here|setting an environment locally]]), then developing on the server is a viable alternative. It is also useful for testing your changes in the dev environment (which uses a copy of the production database) before pushing them to production.
+If you don't want to set up a full stack on your own computer (instructions [[here|setting up an environment locally]]), then developing on the server is a viable alternative. It is also useful for testing your changes in the dev environment (which uses a copy of the production database) before pushing them to production.
 
 ## Clone the repository
 
