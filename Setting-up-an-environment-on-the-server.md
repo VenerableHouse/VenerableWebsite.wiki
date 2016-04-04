@@ -8,7 +8,7 @@ git clone https://github.com/RuddockHouse/RuddockWebsite ~/RuddockWebsite
 
 ## Set up your virtualenv
 
-See [[setting up your environment|setting up an environment locally]] for why a virtualenv is recommended.
+See [[setting up an environment locally]] for why a virtualenv is recommended.
 
 ```
 mkdir ~/virtualenvs && cd ~/virtualenvs
