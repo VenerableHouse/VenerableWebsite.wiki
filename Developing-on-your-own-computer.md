@@ -1,5 +1,3 @@
-# Using your own computer
-
 These instructions are written assuming you start with a clean installation of Ubuntu, and can be lightly modified for other Linux distros or OS X.
 
 ## Clone the repository
@@ -107,10 +105,3 @@ pip install -r requirements.txt
 python run_server.py --port 5000 --env test
 ```
 And make requests to the test server by pointing your browser to http://localhost:5000/.
-
-# Developing on the Ruddock server
-
-This is an alternative if you don't want to set up a full stack on your own computer. It is also useful for verifying changes in the dev environment before pushing it to production. 
-
-
-
