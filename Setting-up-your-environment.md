@@ -104,4 +104,4 @@ source-ruddweb (activate the virtualenv)
 pip install -r requirements.txt
 python run_server.py --port 5000 --env test
 ```
-And make requests to the test server by pointing your browser to http://localhost:5000/.
+And make requests to the test server by pointing your browser to [localhost:5000](http://localhost:5000).
