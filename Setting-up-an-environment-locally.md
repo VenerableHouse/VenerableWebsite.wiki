@@ -4,8 +4,7 @@ These instructions are written assuming you start with a clean installation of U
 ```
 git clone https://github.com/RuddockHouse/RuddockWebsite
 ```
-I'd recommend setting up ssh with Github:
-https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/
+I'd recommend setting up [ssh with Github](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/).
 
 ## Installing Python
 
