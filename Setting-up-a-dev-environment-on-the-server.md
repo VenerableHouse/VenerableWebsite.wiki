@@ -1,0 +1,30 @@
+If you don't want to set up a full stack on your own computer (instructions [[here|setting up your environment]]), then developing on the server is a viable alternative. It is also useful for testing your changes in the dev environment (which uses a copy of the production database) before pushing them to production.
+
+## Clone the repository
+
+```
+git clone https://github.com/RuddockHouse/RuddockWebsite ~/RuddockWebsite
+```
+
+## Set up your virtualenv
+
+See [[setting up your environment|setting up your environment]] for why a virtualenv is recommended.
+
+```
+mkdir ~/virtualenvs && cd ~/virtualenvs
+virtualenv ruddweb
+source ~/virtualenvs/ruddweb/bin/activate
+cd ~/RuddockWebsite
+pip install -r requirements.txt
+```
+
+## Running the test environment
+
+```
+python run_server.py --port 5000 --env (dev|test|prod)
+```
+When running Flask's built in test server, you can only connect to it from localhost (don't change this; opening up the test server to the internet is a huge security risk!). To get around this, you will need to do port forwarding:
+```
+ssh -L 9001:localhost:5000 <host>
+```
+Then, when you make a request to [localhost:9001](http://localhost:9001) on your own computer, it forwards the request to the host's [localhost:5000](http://localhost:5000) port. So if the Flask application is listening on port 5000 (the default), then browsing [localhost:9001](http://localhost:9001) on your computer will send requests to the test application.
