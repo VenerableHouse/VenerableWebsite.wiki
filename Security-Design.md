@@ -4,6 +4,8 @@ For better or for worse, passwords are how we handle authentication (no 2FA for 
 
 We use a custom format for storing the hashes in the database. Historically, we used to use single round MD5 for hashing. When we migrated to the more secure SHA256 function, we decided it was not a good idea to invalidate passwords for the vast majority of the accounts (as alums log in infrequently, if at all). Instead, we would compute a new hash by composing the two algorithms, and if verification is successful, we silently migrate the hashed password to only using the new algorithm. The format we use to store the hashes handles the general case of this problem, so any future migrations should be very straightforward.
 
+For the original discussion, see https://github.com/RuddockHouse/RuddockWebsite/pull/65
+
 Key ideas:
 * SHA256(MD5(password)) is far better than MD5(password), and is only slightly worse than SHA256(password).
 * The salts at each step must be preserved, to be able to replicate how the hash was computed.
