@@ -15,3 +15,4 @@ _lzma
 Database issues:
 * We need to use pymysql instead of mysql-python as the python driver.
 * Currently running into issues where pymysql doesn't detect the unix socket automatically the way mysql-python did. We may need to add a unix socket arg to the environment config or alternatively make the database actually listen to tcp ports.
+ * Actually this was only an issue on OS X, since macports installs things in /opt instead of /usr/local. Linux is fine.
