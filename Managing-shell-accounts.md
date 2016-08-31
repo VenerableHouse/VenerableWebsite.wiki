@@ -4,7 +4,12 @@ All active devs should have shell access to the website server.
 
 TODO
 
-Fingerprint:
+## Generating a SSH key (for the client):
+```
+$ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+```
+
+## Server key fingerprint:
 ```
 $ ssh-keygen -l -f /etc/ssh/ssh_host_rsa_key.pub 
 2048 05:ed:ca:b3:69:f6:2e:64:b3:5b:3d:d9:88:15:41:a3
