@@ -104,3 +104,9 @@ pip install -r requirements.txt
 python run_server.py --port 5000 --env test
 ```
 And make requests to the test server by pointing your browser to [localhost:5000](http://localhost:5000).
+
+## OS X
+
+If you use MacPorts to manage packages on your Mac, most of the above steps are the same (install the corresponding MacPorts package). For MariaDB, follow these instructions:
+
+https://trac.macports.org/wiki/howto/MySQL
