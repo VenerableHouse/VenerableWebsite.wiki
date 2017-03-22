@@ -28,3 +28,17 @@ When running Flask's built in test server, you can only connect to it from local
 ssh -L 9001:localhost:5000 <host>
 ```
 Then, when you make a request to [localhost:9001](http://localhost:9001) on your own computer, it forwards the request to the host's [localhost:5000](http://localhost:5000) port. So if the Flask application is listening on port 5000 (the default), then browsing [localhost:9001](http://localhost:9001) on your computer will send requests to the test application.
+
+## Mounting your server directory locally
+
+In the past you may have used a 'shared' folder to edit files located on a virtual machine from your normal development environment. A similar setup can be performed to edit your server directory locally. You'll need to install [sshfs](https://github.com/osxfuse/osxfuse/wiki/SSHFS). Create a local `mountpoint` directory to mirror the remote directory. Then mount the remote directory with:
+
+```sshfs username@ruddock.caltech.edu:RuddockWebsite/ mountpoint```
+
+(this assumes that you have the RuddockWebsite repo cloned on your server directory).
+
+At the end of your development session you can unmount with:
+
+```sshfs umount mountpoint```
+
+ 
