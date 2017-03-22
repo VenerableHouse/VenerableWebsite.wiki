@@ -2,7 +2,7 @@ Within RuddockWebsite, there are the following directories:
 
 * database - contains SQL scripts for setting up the database, or filling it with test data
 * ruddock - contains the website proper
-    * <files> - util functions, constants, etc
+    * \<files\> - util functions, constants, etc
     * modules - most of the actual contents of the site
         * account - for creating accounts
         * admin - adding new users, office assignments, etc
