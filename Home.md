@@ -11,5 +11,8 @@ You will also want to familiarize yourself with our stack:
 * [Pytest](http://pytest.org/latest/)
 * [Unittest](https://docs.python.org/2/library/unittest.html) (soon!)
 
+Project Structure
+* [[Directory Structure]]
+
 Sysadmin things:
 * [[Managing the production environment]]
