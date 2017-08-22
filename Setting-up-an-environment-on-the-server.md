@@ -39,6 +39,6 @@ In the past you may have used a 'shared' folder to edit files located on a virtu
 
 At the end of your development session you can unmount with:
 
-```sshfs umount mountpoint```
+```umount mountpoint```
 
  
