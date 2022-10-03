@@ -1,4 +1,4 @@
-Within RuddockWebsite, there are the following directories:
+Within VenerableWebsite, there are the following directories:
 
 * database - contains SQL scripts for setting up the database, or filling it with test data
 * ruddock - contains the website proper
