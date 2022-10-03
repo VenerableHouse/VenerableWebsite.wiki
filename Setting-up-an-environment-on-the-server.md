@@ -3,7 +3,7 @@ If you don't want to set up a full stack on your own computer (instructions [[he
 ## Clone the repository
 
 ```
-git clone https://github.com/RuddockHouse/RuddockWebsite ~/RuddockWebsite
+git clone https://github.com/VenerableHouse/VenerableWebsite ~/VenerableWebsite
 ```
 
 ## Set up your virtualenv
@@ -14,7 +14,7 @@ See [[setting up an environment locally]] for why a virtualenv is recommended.
 mkdir ~/virtualenvs && cd ~/virtualenvs
 virtualenv ruddweb
 source ~/virtualenvs/ruddweb/bin/activate
-cd ~/RuddockWebsite
+cd ~/VenerableWebsite
 pip install -r requirements.txt
 ```
 
@@ -33,9 +33,9 @@ Then, when you make a request to [localhost:9001](http://localhost:9001) on your
 
 In the past you may have used a 'shared' folder to edit files located on a virtual machine from your normal development environment. A similar setup can be performed to edit your server directory locally. You'll need to install [sshfs](https://github.com/osxfuse/osxfuse/wiki/SSHFS). Create a local `mountpoint` directory to mirror the remote directory. Then mount the remote directory with:
 
-```sshfs username@ruddock.caltech.edu:RuddockWebsite/ mountpoint```
+```sshfs username@venerable.caltech.VenerableWebsite/ mountpoint```
 
-(this assumes that you have the RuddockWebsite repo cloned on your server directory).
+(this assumes that you have the VenerableWebsite repo cloned on your server directory).
 
 At the end of your development session you can unmount with:
 
